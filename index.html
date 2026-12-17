@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bosco Business</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+             font-family: "Oswald", sans-serif;
+        }
+        nav {
+            background-color: midnightblue;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        a {
+            font-family: Arial, Helvetica, sans-serif;
+            color:white;
+            padding: 10px;
+            text-decoration: none;
+        }
+        a:hover {
+            color:red;
+            text-shadow: 2px 2px 2px white;
+        }
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            background-image: url("images/business.jpg");
+            background-position: center center;
+        }
+        div#titular {
+            border: 2px solid red;
+            text-align: center;
+        }
+        div#titular h1 {
+            color: orange;
+            text-shadow: 2px 2px 2px black;
+            font-size: 3em;
+        }
+        div#titular h2 {
+            color: white;
+            text-shadow: 2px 2px 2px black;
+            font-size: 2em;
+        }
+        section#quienes-somos {
+            text-align: center;
+            padding: 20px;
+        }
+        .titulo {
+            color: purple;
+            font-size: 0.9;
+            text-shadow: 2px 2px 2px orange;
+            text-align: center;
+            padding: 10px;
+        }
+        #imagen {
+            border-radius: 50%;
+        }
+        footer {
+            height: 100px;
+            background-color: grey;
+            display: flex;
+            justify-content: center;
+             align-items: center;
+        }
+        .servicio {
+            /* border: 2px solid red;*/
+            width: 28%;
+            text-align: center;
+            background-color: aliceblue;
+            border-radius: 5px;
+            box-shadow: 3px 3px 3px black;
+            padding: 10px;
+        }
+        section#nuestros-servicios {
+            background-color: antiquewhite;
+            padding: 20px;
+
+        }
+        .servicio img {
+            width: 80%;
+        }
+        #contenedor-servicios {
+            border: 2px solid green;
+                        display: flex;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Quienes Somos</a>
+        <a href="#">Consultoría</a>
+        <a href="#">Diseño Web</a>
+        <a href="#">Dónde Estamos</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <header>
+        <div id="titular">
+            <h1>Bosco Business</h1>
+            <h2>Tu puerta al futuro</h2>
+        </div>
+    </header>
+    <section id="quienes-somos">
+            <h1 class="titulo">
+                lo dicen nuestros clientes
+            </h1>
+            <img id="imagen" src="images/chica.jpg" alt="">
+            <h2>Bosco Business es la solución para su empresa</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequatur, repudiandae iure aliquid sequi doloribus vitae, autem qui minus impedit earum cumque? Eos, mollitia natus dolores sed eum ut consequatur totam.</p>
+
+    </section>
+    <section id="nuestros-servicios">
+        <h2 class="titulo">nuestros servicios</h2>
+        <div id="contenedor-servicios">
+            <div class="servicio">
+                <h3>Diseño Web</h3>
+                <img src="images/diseno.avif" alt="">
+            </div>
+            <div class="servicio">
+                <h3>Programación Apps</h3>
+                <img src="images/programacion-de-dispositivos-moviles.png" alt="">
+            </div>
+            <div class="servicio">
+                <h3>Marketing Digital</h3>
+                <img src="images/digital-campaign.png" alt="">
+            </div>
+        </div> <!--fin de contenedor-servicios"-->
+    </section>
+    <footer>
+        <h2>&copy;Bosco Business 2026</h2>
+    </footer>
+</body>
+</html>
